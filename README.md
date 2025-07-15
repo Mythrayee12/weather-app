@@ -1,70 +1,81 @@
-# Getting Started with Create React App
+# Weather App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple and responsive weather application built with React that fetches real-time weather data for any city.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+- Search for current weather by city name
+- Displays temperature, humidity, wind speed, and weather conditions
+- 5-hour forecast view
+- User-friendly and responsive UI
+- Weather condition icons and emojis for better visualization
 
-### `npm start`
+## Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Check out the live demo here: [https://weather-app-one-woad-13.vercel.app/](https://weather-app-one-woad-13.vercel.app/)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Technologies Used
 
-### `npm test`
+- React
+- Tailwind CSS
+- OpenWeatherMap API
+- Fetch API
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Installation
 
-### `npm run build`
+1. Clone the repository:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+   ```bash
+   git clone https://github.com/yourusername/weather-app.git
+   cd weather-app
+Install dependencies:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+bash
+Copy
+Edit
+npm install
+Create a .env file in the root directory and add your API key:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+env
+Copy
+Edit
+REACT_APP_WEATHER_API_KEY=your_api_key_here
+Start the development server:
 
-### `npm run eject`
+bash
+Copy
+Edit
+npm start
+Open your browser at http://localhost:3000 to view the app.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Usage
+Enter the city name in the search bar.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Press Enter or click the search button.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+View current weather and 5-hour forecast.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+API Key
+This app uses the OpenWeatherMap API. You can get your free API key by signing up at https://openweathermap.org/api.
 
-## Learn More
+#Folder Structure
+bash
+Copy
+Edit
+weather-app/
+│
+├── public/           # Static assets
+├── src/
+│   ├── components/   # React components
+│   ├── styles/       # CSS or Tailwind files
+│   ├── App.js        # Main app component
+│   ├── index.js      # React entry point
+│   └── ...
+├── .env              # Environment variables (not committed)
+├── package.json
+└── README.md
+#Contributing
+Contributions are welcome! Please fork the repository and create a pull request.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+#License
+This project is licensed under the MIT License.
